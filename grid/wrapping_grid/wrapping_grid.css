@@ -1,0 +1,26 @@
+body {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    background: darkslategray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    justify-content: center;
+    gap: 1em;
+}
+
+.item {
+    height: 200px;
+    /* width: 100%; */
+    background-color: aqua;
+    padding: 1em;
+    text-align: center;
+    border-radius: 10px;
+}

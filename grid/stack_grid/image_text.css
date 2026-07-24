@@ -1,0 +1,40 @@
+body {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    background: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.wrapper {
+    border-radius: 1em;
+    width: 30em;
+    
+    display: grid;
+    place-items: end;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1em;
+
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+.text-container {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+
+    height: max-content;
+    /* width: 100%; */
+    padding: 2em;
+    background: rgba(8, 5, 30, 0.5);
+    color: white;
+    border-radius: 1.5em;
+    font-size: x-small;
+}
